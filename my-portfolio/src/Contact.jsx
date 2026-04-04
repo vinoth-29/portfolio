@@ -1,5 +1,5 @@
 import { FaLinkedin, FaPhone, FaEnvelope, FaFileDownload } from 'react-icons/fa';
-import resumePDF from './Palani_.Res.pdf'; // update with your actual file name
+import resumePDF from './_Palaniappan.Res.pdf'; // update with your actual file name
 
 const Contact = () => {
   return (
